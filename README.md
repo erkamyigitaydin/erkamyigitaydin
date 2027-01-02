@@ -46,8 +46,8 @@ brew install --cask erkamyigitaydin/tap/damla
 | | |
 |---|---|
 | 💧 **Damla** | [v0.8.11](https://github.com/erkamyigitaydin/Damla/releases/tag/v0.8.11) shipped 2 months ago |
-| 📈 **Last 30 days** | **139** contributions across **14** days |
-| 🔥 **Streak** | **5** days running · best this year **16** |
+| 📈 **Last 30 days** | **146** contributions across **14** days |
+| 🔥 **Streak** | **6** days running · best this year **16** |
 | 📅 **Busiest day** | Tuesday |
 <!-- LIVE:END -->
 
